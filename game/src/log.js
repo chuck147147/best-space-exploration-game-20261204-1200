@@ -1,0 +1,1 @@
+export function createLog(){return []}export function addLog(log,time,title,detail){const sec=Math.max(0,Math.floor(time));log.unshift({time:`T+${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`,title,detail});if(log.length>12)log.length=12}
